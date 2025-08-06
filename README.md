@@ -1,2 +1,19 @@
-# implement-a-interactive-blockchain-dapp-
-A interactive blockchain dApp with a notifier feature.
+# Implement A Interactive Blockchain Dapp Notifier
+
+This repository contains an auto-generated Ruby file for:
+
+- implement a interactive blockchain dApp notifier
+- **Language**: Ruby
+
+## Description
+
+This file serves as a base implementation for the concept: *implement a interactive blockchain dApp notifier*.  
+It can be used for educational, prototyping, or inspiration purposes.
+
+## How to Use
+
+Clone the repo, open `b2g8_implement_a_int.rb` and extend or run it according to your needs.
+
+---
+
+
